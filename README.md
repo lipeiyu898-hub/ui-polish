@@ -4,6 +4,8 @@ A [Claude Code](https://claude.com/claude-code) skill for polishing UI and inter
 
 一个优化界面和交互的 Claude Code skill：先删后加，对齐到像素，动效缓入缓出，文案说人话。
 
+https://github.com/user-attachments/assets/72631cbd-7286-4fff-b39c-d60afbbfff3b
+
 ## 安装
 
 ```bash
